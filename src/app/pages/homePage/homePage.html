@@ -1,0 +1,18 @@
+<div
+  class="
+    fixed z-50
+    bottom-4 right-4      <!-- móvil -->
+    md:top-4 md:right-4   <!-- desktop -->
+    md:bottom-auto
+    md:mt-10
+  "
+>
+  <button
+    (click)="toggleTheme()"
+    class="bg-black text-white px-3 py-2 rounded shadow"
+  >
+    Cambiar a {{ theme() === 'light' ? '🌙 Oscuro' : '🌞 Claro' }}
+  </button>
+</div>
+
+<div #map class="w-full h-[calc(100vh-80px)]"></div>
